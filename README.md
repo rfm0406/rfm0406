@@ -27,6 +27,7 @@ de software e construir soluções digitais úteis.
 - **Sistemas de Informação — Fundação Santo André**
 
 - **Técnico em Informática — ETEC Jorge Street**
+
   Concluído.
 
 - **Inglês intermediário.**
@@ -99,19 +100,16 @@ aprendizado técnico, desenvolvimento web e trabalho em equipe.
 
 ## 📊 GitHub Stats
 
-![Resumo do perfil](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SEU_USUARIO_GITHUB&theme=tokyonight)
+![Resumo do perfil](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rfm0406&theme=tokyonight)
 
-![Estatísticas do GitHub](https://github-stats-extended.vercel.app/api?username=SEU_USUARIO_GITHUB&show_icons=true&theme=tokyonight&hide_border=true)
+![Estatísticas do GitHub](https://github-stats-extended.vercel.app/api?username=rfm0406&show_icons=true&theme=tokyonight&hide_border=true)
 
 ---
 
-## 📫 Contato
+## 📫 Contato 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rafaelmarques0406/)
 
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_rf.marquesm/)
 
 [![E-mail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rafaelmarques0406@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SEU_LINKEDIN/)
-
-[![E-mail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:SEU_EMAIL)
