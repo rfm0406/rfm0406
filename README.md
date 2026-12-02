@@ -104,6 +104,8 @@ aprendizado técnico, desenvolvimento web e trabalho em equipe.
 
 ![Estatísticas do GitHub](https://github-stats-extended.vercel.app/api?username=rfm0406&show_icons=true&theme=tokyonight&hide_border=true)
 
+**Sempre interessado em aprender, colaborar e trocar experiências sobre tecnologia**
+
 ---
 
 ## 📫 Contato 
