@@ -27,7 +27,6 @@ de software e construir soluções digitais úteis.
 - **Sistemas de Informação — Fundação Santo André**
 
 - **Técnico em Informática — ETEC Jorge Street**
-
   Concluído.
 
 - **Inglês intermediário.**
