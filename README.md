@@ -104,8 +104,6 @@ aprendizado técnico, desenvolvimento web e trabalho em equipe.
 
 ![Estatísticas do GitHub](https://github-stats-extended.vercel.app/api?username=rfm0406&show_icons=true&theme=tokyonight&hide_border=true)
 
-**Sempre interessado em aprender, colaborar e trocar experiências sobre tecnologia**
-
 ---
 
 ## 📫 Contato 
@@ -115,3 +113,5 @@ aprendizado técnico, desenvolvimento web e trabalho em equipe.
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_rf.marquesm/)
 
 [![E-mail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rafaelmarques0406@gmail.com)
+
+Sempre interessado em **aprender, colaborar e trocar experiências** sobre tecnologia e inteligência artificial.
